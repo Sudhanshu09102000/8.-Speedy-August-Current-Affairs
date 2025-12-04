@@ -520,141 +520,196 @@
   </style>
 
   <style>
-
     .card-app {
-  backdrop-filter: blur(20px);
-  background: rgba(255,255,255,0.25) !important;
-  border: 1px solid rgba(255,255,255,0.35);
-  box-shadow: 0 12px 42px rgba(0,0,0,0.10);
-  animation: fadeIn 1s ease;
-}
-.option-label {
-  transition: all 0.3s ease;
-}
+      backdrop-filter: blur(20px);
+      background: rgba(255, 255, 255, 0.25) !important;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 12px 42px rgba(0, 0, 0, 0.10);
+      animation: fadeIn 1s ease;
+    }
 
-.option-label:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 22px rgba(13, 110, 253, 0.25);
-  border-color: #0d6efd;
-}
-/* REMOVE floating animation */
-#question-box {
-  animation: none !important;
-  transform: none !important;
-}
+    .option-label {
+      transition: all 0.3s ease;
+    }
+
+    .option-label:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 22px rgba(13, 110, 253, 0.25);
+      border-color: #0d6efd;
+    }
+
+    /* REMOVE floating animation */
+    #question-box {
+      animation: none !important;
+      transform: none !important;
+    }
 
 
-/* --------------------------------------------------
+    /* --------------------------------------------------
    FIXES REQUESTED BY USER
    -------------------------------------------------- */
 
-/* Remove blue glowing border */
-.question-box {
-  background: #fff !important;
-  border-radius: 15px !important;
-  border: 1px solid #e6e6e6 !important;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-}
+    /* Remove blue glowing border */
+    .question-box {
+      background: #fff !important;
+      border-radius: 15px !important;
+      border: 1px solid #e6e6e6 !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
 
-/* Remove floating / tilting effect */
-#question-box {
-  animation: none !important;
-  transform: none !important;
-}
-
-
-@keyframes floating {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-8px); }
-  100% { transform: translateY(0px); }
-}
-.qbtn {
-  transition: 0.3s ease;
-}
-
-.qbtn:hover {
-  transform: scale(1.18);
-  box-shadow: 0 0 12px rgba(0, 255, 200, 0.6);
-}
-body {
-  animation: fadeIn 0.8s ease;
-}
-
-@keyframes fadeIn {
-  0% { opacity: 0; transform: scale(0.98); }
-  100% { opacity: 1; transform: scale(1); }
-}
-.swipe-left {
-  animation: swipeLeftNew 0.35s ease;
-}
-.swipe-right {
-  animation: swipeRightNew 0.35s ease;
-}
-
-@keyframes swipeLeftNew {
-  0% { transform: translateX(0); opacity: 1; }
-  100% { transform: translateX(-80px); opacity: 0; }
-}
-
-@keyframes swipeRightNew {
-  0% { transform: translateX(0); opacity: 1; }
-  100% { transform: translateX(80px); opacity: 0; }
-}
-
-.swipe-reset {
-  animation: resetSwipe 0.35s ease;
-}
-
-@keyframes resetSwipe {
-  0% { transform: translateX(80px); opacity:0; }
-  100% { transform: translateX(0); opacity:1; }
-}
-.btn {
-  transition: all 0.25s ease;
-}
-
-.btn:hover {
-  transform: translateY(-2px) scale(1.05);
-  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
-}
-
-.btn:active {
-  transform: scale(0.95);
-}
-/* CLEAN QUESTION BOX — No blue border */
-.question-box {
-  background: #fff !important;
-  border-radius: 15px !important;
-  border: 1px solid #e6e6e6 !important;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-}
+    /* Remove floating / tilting effect */
+    #question-box {
+      animation: none !important;
+      transform: none !important;
+    }
 
 
-@keyframes borderGlow {
-  0% { filter: hue-rotate(0deg); }
-  100% { filter: hue-rotate(360deg); }
-}
-.option-label.selected {
-  position: relative;
-  overflow: hidden;
-}
+    @keyframes floating {
+      0% {
+        transform: translateY(0px);
+      }
 
-.option-label.selected::after {
-  content: "";
-  position: absolute;
-  top: -120%;
-  left: -100%;
-  width: 300%;
-  height: 300%;
-  background: radial-gradient(circle, rgba(255,255,255,0.5), transparent 60%);
-  animation: shineEffect 0.9s ease-out;
-}
+      50% {
+        transform: translateY(-8px);
+      }
 
-@keyframes shineEffect {
-  0% { transform: translate(-50%, -50%); opacity: 0.7; }
-  100% { transform: translate(60%, 60%); opacity: 0; }
-}
+      100% {
+        transform: translateY(0px);
+      }
+    }
 
+    .qbtn {
+      transition: 0.3s ease;
+    }
+
+    .qbtn:hover {
+      transform: scale(1.18);
+      box-shadow: 0 0 12px rgba(0, 255, 200, 0.6);
+    }
+
+    body {
+      animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.98);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .swipe-left {
+      animation: swipeLeftNew 0.35s ease;
+    }
+
+    .swipe-right {
+      animation: swipeRightNew 0.35s ease;
+    }
+
+    @keyframes swipeLeftNew {
+      0% {
+        transform: translateX(0);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateX(-80px);
+        opacity: 0;
+      }
+    }
+
+    @keyframes swipeRightNew {
+      0% {
+        transform: translateX(0);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateX(80px);
+        opacity: 0;
+      }
+    }
+
+    .swipe-reset {
+      animation: resetSwipe 0.35s ease;
+    }
+
+    @keyframes resetSwipe {
+      0% {
+        transform: translateX(80px);
+        opacity: 0;
+      }
+
+      100% {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    .btn {
+      transition: all 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px) scale(1.05);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+    }
+
+    /* CLEAN QUESTION BOX — No blue border */
+    .question-box {
+      background: #fff !important;
+      border-radius: 15px !important;
+      border: 1px solid #e6e6e6 !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+
+    @keyframes borderGlow {
+      0% {
+        filter: hue-rotate(0deg);
+      }
+
+      100% {
+        filter: hue-rotate(360deg);
+      }
+    }
+
+    .option-label.selected {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .option-label.selected::after {
+      content: "";
+      position: absolute;
+      top: -120%;
+      left: -100%;
+      width: 300%;
+      height: 300%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.5), transparent 60%);
+      animation: shineEffect 0.9s ease-out;
+    }
+
+    @keyframes shineEffect {
+      0% {
+        transform: translate(-50%, -50%);
+        opacity: 0.7;
+      }
+
+      100% {
+        transform: translate(60%, 60%);
+        opacity: 0;
+      }
+    }
   </style>
 </head>
 
@@ -669,18 +724,9 @@ body {
 
 
   <div class="container py-4">
-    <!-- <div>
-      <center> <b style="font-size: larger; color: #f8f9fb; text-decoration: underline;"> Haryanaka Dynasty : 544 BC-412 BC		 </b>
-      </center>
-    </div> -->
-    <div class="topbar mb-3">
-      <div style="display:flex; align-items:center; gap:15px; color:#fff; font-weight:600;">
-        <span id="modeLabel"></span>
-        <button id="modeSwitcher" class="btn btn-dark">🌙 Dark Mode</button>
 
-        <span id="hintLabel"></span>
-        <button id="hintToggle" class="btn btn-secondary">Exam Mode</button>
-      </div>
+    <div class="topbar mb-3">
+
 
 
       <div class="text-end">
@@ -709,8 +755,12 @@ body {
               <button id="reviewNextBtn" class="btn btn-warning">Mark for Review & Next</button>
               <button id="clearBtn" class="btn btn-outline-danger">Clear Response</button>
               <button id="jumpBtn" class="btn btn-outline-info">Jump To</button>
-
+              <button id="soundToggle" class="btn btn-success">🔊 Sound ON</button>
+              <button id="modeSwitcher" class="btn btn-dark">🌙 Dark Mode</button>
+              <button id="hintToggle" class="btn btn-secondary">Exam Mode</button>
             </div>
+
+
 
 
 
@@ -812,7 +862,7 @@ body {
     </div>
   </div>
 
-    <div id="google_translate_element" style="position: absolute; top: 10px; right: 10px;"></div>
+  <div id="google_translate_element" style="position: absolute; top: 10px; right: 10px;"></div>
 
 
 
@@ -823,9 +873,9 @@ body {
 
 
 
-<script type="text/javascript" 
-        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
-</script>
+  <script type="text/javascript"
+    src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+    </script>
 
 
   <script>
@@ -836,6 +886,8 @@ body {
     const wrongSound = new Audio("b.mp3");
 
     function playFeedbackSound(isCorrect) {
+      if (!soundEnabled) return; // ❌ No sound if OFF
+
       if (isCorrect) {
         correctSound.currentTime = 0;
         correctSound.play();
@@ -844,6 +896,26 @@ body {
         wrongSound.play();
       }
     }
+
+
+    let soundEnabled = true; // default: sound ON
+
+    document.getElementById("soundToggle").addEventListener("click", () => {
+      soundEnabled = !soundEnabled;
+
+      const btn = document.getElementById("soundToggle");
+
+      if (soundEnabled) {
+        btn.classList.remove("btn-danger");
+        btn.classList.add("btn-success");
+        btn.innerText = "🔊 Sound ON";
+      } else {
+        btn.classList.remove("btn-success");
+        btn.classList.add("btn-danger");
+        btn.innerText = "🔇 Sound OFF";
+      }
+    });
+
 
     document.getElementById('toggleNavBtn').addEventListener('click', () => {
       const nav = document.getElementById('question-nav');
@@ -937,87 +1009,87 @@ body {
     }
 
     function renderQuestion(num) {
-  const q = questions[num];
-  if (!q) return;
-  if (!q._shuffled) shuffleOptionsForQuestion(q);
-  const s = q._shuffled;
+      const q = questions[num];
+      if (!q) return;
+      if (!q._shuffled) shuffleOptionsForQuestion(q);
+      const s = q._shuffled;
 
-  const qImg = document.getElementById('question-image');
-  qImg.innerHTML = '';
-  if (q.image) {
-    qImg.innerHTML = `<img src="${escapeHtml(q.image)}" class="img-fluid rounded" style="max-height:240px;">`;
-  }
+      const qImg = document.getElementById('question-image');
+      qImg.innerHTML = '';
+      if (q.image) {
+        qImg.innerHTML = `<img src="${escapeHtml(q.image)}" class="img-fluid rounded" style="max-height:240px;">`;
+      }
 
-  document.getElementById('questionText').innerHTML = `<div><strong>Q${num}.</strong> ${escapeHtml(q.text)}</div>`;
+      document.getElementById('questionText').innerHTML = `<div><strong>Q${num}.</strong> ${escapeHtml(q.text)}</div>`;
 
-  const optionsWrap = document.getElementById('options');
-  optionsWrap.innerHTML = s.meta.map((m, idx) => {
-    const pos = idx + 1;
-    const selected = (answers[num] && answers[num].selectedMetaId === m.id) ? 'selected' : '';
-    return `
+      const optionsWrap = document.getElementById('options');
+      optionsWrap.innerHTML = s.meta.map((m, idx) => {
+        const pos = idx + 1;
+        const selected = (answers[num] && answers[num].selectedMetaId === m.id) ? 'selected' : '';
+        return `
       <label class="option-label ${selected}" data-pos="${pos}" data-original-id="${m.id}">
         <div class="badge-pos bg-light text-muted">${pos}</div>
         <div>${escapeHtml(m.text)}</div>
       </label>
     `;
-  }).join('');
+      }).join('');
 
-  // After submission, show correct/wrong answers and disable clicks
-  if (testSubmitted) {
-    const origCorrectId = parseInt(q.correct, 10) - 1;
-    const curAns = answers[num];
+      // After submission, show correct/wrong answers and disable clicks
+      if (testSubmitted) {
+        const origCorrectId = parseInt(q.correct, 10) - 1;
+        const curAns = answers[num];
 
-    document.querySelectorAll('#options .option-label').forEach((lbl) => {
-      const origId = parseInt(lbl.dataset.originalId, 10);
+        document.querySelectorAll('#options .option-label').forEach((lbl) => {
+          const origId = parseInt(lbl.dataset.originalId, 10);
 
-      // Always show the correct answer
-      if (origId === origCorrectId) {
-        lbl.classList.add('correct');
-        lbl.querySelector('.badge-pos').innerHTML = '✔';
+          // Always show the correct answer
+          if (origId === origCorrectId) {
+            lbl.classList.add('correct');
+            lbl.querySelector('.badge-pos').innerHTML = '✔';
+          }
+
+          // If the user answered and it was wrong, mark their answer as wrong
+          if (curAns && (curAns.selectedMetaId !== null && curAns.selectedMetaId !== undefined)) {
+            if (curAns.selectedMetaId === origId && curAns.selectedMetaId !== origCorrectId) {
+              lbl.classList.add('wrong');
+              lbl.querySelector('.badge-pos').innerHTML = '✖';
+            }
+          }
+        });
       }
 
-      // If the user answered and it was wrong, mark their answer as wrong
-      if (curAns && (curAns.selectedMetaId !== null && curAns.selectedMetaId !== undefined)) {
-        if (curAns.selectedMetaId === origId && curAns.selectedMetaId !== origCorrectId) {
-          lbl.classList.add('wrong');
-          lbl.querySelector('.badge-pos').innerHTML = '✖';
-        }
-      }
-    });
-  }
+      // Attach click handlers (with a guard to prevent action after submission)
+      document.querySelectorAll('#options .option-label').forEach(lbl => {
+        lbl.addEventListener('click', () => {
+          if (testSubmitted) return; // PREVENT CLICKS AFTER SUBMIT
 
-  // Attach click handlers (with a guard to prevent action after submission)
-  document.querySelectorAll('#options .option-label').forEach(lbl => {
-    lbl.addEventListener('click', () => {
-      if (testSubmitted) return; // PREVENT CLICKS AFTER SUBMIT
+          if (answers[currentQuestion] && answers[currentQuestion].answeredFeedback) return;
 
-      if (answers[currentQuestion] && answers[currentQuestion].answeredFeedback) return;
+          const origId = parseInt(lbl.dataset.originalId, 10);
+          const pos = parseInt(lbl.dataset.pos, 10);
+          const prev = answers[currentQuestion] || { selectedMetaId: null, review: false };
 
-      const origId = parseInt(lbl.dataset.originalId, 10);
-      const pos = parseInt(lbl.dataset.pos, 10);
-      const prev = answers[currentQuestion] || { selectedMetaId: null, review: false };
+          answers[currentQuestion] = { selectedMetaId: origId, review: !!prev.review, answeredFeedback: true };
 
-      answers[currentQuestion] = { selectedMetaId: origId, review: !!prev.review, answeredFeedback: true };
+          document.querySelectorAll('#options .option-label').forEach(l => l.classList.remove('selected'));
+          lbl.classList.add('selected');
 
-      document.querySelectorAll('#options .option-label').forEach(l => l.classList.remove('selected'));
-      lbl.classList.add('selected');
+          const q = questions[currentQuestion];
+          const origCorrectId = parseInt(q.correct, 10) - 1;
+          const correctLbl = Array.from(document.querySelectorAll('#options .option-label'))
+            .find(l => parseInt(l.dataset.originalId, 10) === origCorrectId);
 
-      const q = questions[currentQuestion];
-      const origCorrectId = parseInt(q.correct, 10) - 1;
-      const correctLbl = Array.from(document.querySelectorAll('#options .option-label'))
-        .find(l => parseInt(l.dataset.originalId, 10) === origCorrectId);
+          const isCorrect = (origId === origCorrectId);
+          showInstantFeedback(isCorrect, lbl, correctLbl);
+          updateNav(currentQuestion);
+        });
+      });
 
-      const isCorrect = (origId === origCorrectId);
-      showInstantFeedback(isCorrect, lbl, correctLbl);
-      updateNav(currentQuestion);
-    });
-  });
-
-  // Mark current in nav
-  document.querySelectorAll('.qbtn').forEach(b => b.classList.remove('current'));
-  const curBtn = document.getElementById('q' + num);
-  if (curBtn) curBtn.classList.add('current');
-}
+      // Mark current in nav
+      document.querySelectorAll('.qbtn').forEach(b => b.classList.remove('current'));
+      const curBtn = document.getElementById('q' + num);
+      if (curBtn) curBtn.classList.add('current');
+    }
 
 
     function loadQuestion(num) {
@@ -1223,7 +1295,7 @@ body {
       document.getElementById('reviewNextBtn').addEventListener('click', () => { mark(true); });
       document.getElementById('prevBtn').addEventListener('click', () => { if (currentQuestion > 1) loadQuestion(currentQuestion - 1); });
       document.getElementById('clearBtn').addEventListener('click', clearResponse);
-     document.getElementById('jumpBtn').addEventListener('click', jumpTo);
+      document.getElementById('jumpBtn').addEventListener('click', jumpTo);
 
       document.getElementById('submitBtn').addEventListener('click', () => { if (confirm('Submit test?')) submitTest(false); });
     });
@@ -1525,21 +1597,21 @@ body {
       renderQuestion(currentQuestion);
     }
 
-  
-  /* ------------------------------------------------------
-   BEAUTIFUL SWIPE LEFT / RIGHT WITH ANIMATION
---------------------------------------------------------- */
 
-let touchStartX = 0;
-let touchEndX = 0;
-const swipeZone = document.getElementById("question-box");
+    /* ------------------------------------------------------
+     BEAUTIFUL SWIPE LEFT / RIGHT WITH ANIMATION
+  --------------------------------------------------------- */
 
-function animateSwipe(direction, callback) {
-    // Add animation class
-    swipeZone.classList.add(direction === "left" ? "swipe-left" : "swipe-right");
+    let touchStartX = 0;
+    let touchEndX = 0;
+    const swipeZone = document.getElementById("question-box");
 
-    // After animation completes, load next question
-    setTimeout(() => {
+    function animateSwipe(direction, callback) {
+      // Add animation class
+      swipeZone.classList.add(direction === "left" ? "swipe-left" : "swipe-right");
+
+      // After animation completes, load next question
+      setTimeout(() => {
         callback();
 
         // Reset animation
@@ -1547,87 +1619,87 @@ function animateSwipe(direction, callback) {
 
         // Small timeout to ensure reset is applied
         setTimeout(() => {
-            swipeZone.classList.add("swipe-reset");
+          swipeZone.classList.add("swipe-reset");
         }, 20);
 
         // Remove reset class after animation
         setTimeout(() => {
-            swipeZone.classList.remove("swipe-reset");
+          swipeZone.classList.remove("swipe-reset");
         }, 350);
 
-    }, 300);
-}
+      }, 300);
+    }
 
-function handleGesture() {
-    let diff = touchEndX - touchStartX;
+    function handleGesture() {
+      let diff = touchEndX - touchStartX;
 
-    if (Math.abs(diff) < 60) return;
+      if (Math.abs(diff) < 60) return;
 
-    if (diff < 0) {
+      if (diff < 0) {
         // Swipe LEFT → Next
         animateSwipe("left", () => {
-            goToNextQuestion();
+          goToNextQuestion();
         });
-    } else {
+      } else {
         // Swipe RIGHT → Previous
         animateSwipe("right", () => {
-            goToPreviousQuestion();
+          goToPreviousQuestion();
         });
+      }
     }
-}
 
-swipeZone.addEventListener("touchstart", (e) => {
-    touchStartX = e.changedTouches[0].screenX;
-});
+    swipeZone.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    });
 
-swipeZone.addEventListener("touchend", (e) => {
-    touchEndX = e.changedTouches[0].screenX;
-    handleGesture();
-});
+    swipeZone.addEventListener("touchend", (e) => {
+      touchEndX = e.changedTouches[0].screenX;
+      handleGesture();
+    });
 
-/* Existing navigation logic */
-function goToNextQuestion() {
-    if (currentQuestion < totalQuestions) {
+    /* Existing navigation logic */
+    function goToNextQuestion() {
+      if (currentQuestion < totalQuestions) {
         currentQuestion++;
         loadQuestion(currentQuestion);
+      }
     }
-}
 
-function goToPreviousQuestion() {
-    if (currentQuestion > 1) {
+    function goToPreviousQuestion() {
+      if (currentQuestion > 1) {
         currentQuestion--;
         loadQuestion(currentQuestion);
+      }
     }
-}
 
 
 
-// --- create a reusable function that builds help modal content for the current question ---
-function showHelpForCurrentQuestion() {
-  const q = questions[currentQuestion];
-  const e = explanations[currentQuestion];
-  if (!q) return;
+    // --- create a reusable function that builds help modal content for the current question ---
+    function showHelpForCurrentQuestion() {
+      const q = questions[currentQuestion];
+      const e = explanations[currentQuestion];
+      if (!q) return;
 
-  const searchUrl = `https://www.google.com/search?q=${encodeURIComponent(q.text)}`;
+      const searchUrl = `https://www.google.com/search?q=${encodeURIComponent(q.text)}`;
 
-  let helpHTML = `<p><strong>Q${currentQuestion}.</strong> ${q.text}</p><hr>`;
+      let helpHTML = `<p><strong>Q${currentQuestion}.</strong> ${q.text}</p><hr>`;
 
-  if (e && e.text) {
-    helpHTML += `<p>${e.text}</p>`;
-  } else {
-    helpHTML += `<p>No help available for this question.</p>`;
-  }
+      if (e && e.text) {
+        helpHTML += `<p>${e.text}</p>`;
+      } else {
+        helpHTML += `<p>No help available for this question.</p>`;
+      }
 
-  if (e && e.image) {
-    helpHTML += `
+      if (e && e.image) {
+        helpHTML += `
       <div class="text-center my-3">
         <img src="${e.image}" alt="Explanation Image" class="img-fluid rounded shadow-sm"
              style="max-height:250px; object-fit:contain; border:2px solid #ddd; border-radius:10px;">
       </div>
     `;
-  }
+      }
 
-  helpHTML += `
+      helpHTML += `
     <div class="text-center mt-4">
       <a href="${searchUrl}" target="_blank"
          class="btn btn-primary shadow-sm"
@@ -1637,51 +1709,43 @@ function showHelpForCurrentQuestion() {
     </div>
   `;
 
-  document.getElementById('helpContent').innerHTML = helpHTML;
-}
-
-// --- wire help button to use the common function ---
-document.getElementById('helpBtn').removeEventListener?.('click', () => {}); // safe remove if repeated
-document.getElementById('helpBtn').addEventListener('click', () => {
-  showHelpForCurrentQuestion();
-  bootstrap.Modal.getOrCreateInstance(document.getElementById('helpModal')).show();
-});
-
-// --- keyboard toggle for "0" : builds fresh content before showing, hides if already open ---
-document.addEventListener('keydown', function (event) {
-  if (event.key === "0") {
-    const helpEl = document.getElementById("helpModal");
-    const modalInst = bootstrap.Modal.getInstance(helpEl);
-
-    // if modal is open, hide it
-    if (helpEl.classList.contains("show") && modalInst) {
-      modalInst.hide();
-    } else {
-      // otherwise re-build content (for currentQuestion) and show
-      showHelpForCurrentQuestion();
-      bootstrap.Modal.getOrCreateInstance(helpEl).show();
+      document.getElementById('helpContent').innerHTML = helpHTML;
     }
 
-    event.preventDefault();
-  }
-});
+    // --- wire help button to use the common function ---
+    document.getElementById('helpBtn').removeEventListener?.('click', () => { }); // safe remove if repeated
+    document.getElementById('helpBtn').addEventListener('click', () => {
+      showHelpForCurrentQuestion();
+      bootstrap.Modal.getOrCreateInstance(document.getElementById('helpModal')).show();
+    });
+
+    // --- keyboard toggle for "0" : builds fresh content before showing, hides if already open ---
+    document.addEventListener('keydown', function (event) {
+      if (event.key === "0") {
+        const helpEl = document.getElementById("helpModal");
+        const modalInst = bootstrap.Modal.getInstance(helpEl);
+
+        // if modal is open, hide it
+        if (helpEl.classList.contains("show") && modalInst) {
+          modalInst.hide();
+        } else {
+          // otherwise re-build content (for currentQuestion) and show
+          showHelpForCurrentQuestion();
+          bootstrap.Modal.getOrCreateInstance(helpEl).show();
+        }
+
+        event.preventDefault();
+      }
+    });
 
 
   </script>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  
 
-    <script type="text/javascript">
-function googleTranslateElementInit() {
-  new google.translate.TranslateElement({
-      pageLanguage: 'en',
-      includedLanguages: 'af,sq,am,ar,hy,az,eu,be,bn,bg,ca,ceb,zh-CN,zh-TW,co,hr,cs,da,nl,en,eo,et,fi,fr,fy,gl,ka,de,el,gu,ht,ha,haw,iw,hi,hmn,hu,is,ig,id,ga,it,ja,jw,kn,kk,km,rw,ko,ku,ky,lo,la,lv,lt,lb,mk,mg,ms,ml,mt,mi,mr,mn,my,ne,no,ny,or,ps,fa,pl,pt,pa,ro,ru,sm,gd,sr,st,si,sk,sl,so,es,su,sw,sv,tl,tg,ta,tt,te,th,tr,tk,uk,ur,ug,uz,vi,cy,xh,yi,yo,zu',
-      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
-  }, 'google_translate_element');
-}
-</script>
-  
+
+
+
 </body>
 
 
